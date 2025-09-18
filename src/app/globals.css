@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ecfdf5; /* emerald-50 */
+  --foreground: #111827; /* gray-900 */
+}
+
+/* Force a consistent light theme background to avoid dark outer gutters */
+/* Remove the dark-mode override so background stays light */
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--background); }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Small utility to hide scrollbar in suggestion dropdown on WebKit */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
